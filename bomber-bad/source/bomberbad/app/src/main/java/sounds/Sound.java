@@ -29,8 +29,13 @@ public class Sound {
 			if (field.getType().getName().equals("int")) {
 				String name = field.getName();
 				int id = GameApp.CTX.getResources().getIdentifier(name,"raw",packname);
-				int i = soundPool.load(GameApp.CTX, id, 1);
-				soundIds.put(id,i);
+				try {
+					int i = soundPool.load(GameApp.CTX, id, 1);
+					soundIds.put(id,i);
+				} catch (Exception e) {
+					// shortcut: skips non-audio raw resources bundled by libraries (e.g. firebase_common_keep.xml); upgrade to an explicit sound name allow-list if a real sound ever gets skipped this way
+					Log.w("Sound", "Skipped non-audio raw resource: " + name, e);
+				}
 			}
 		}
 	}

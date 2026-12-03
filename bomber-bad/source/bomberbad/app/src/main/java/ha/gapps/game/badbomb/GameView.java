@@ -11,10 +11,13 @@ import android.graphics.Color;
 import android.graphics.Paint;
 import android.graphics.Paint.Style;
 import android.graphics.Typeface;
+import android.os.Bundle;
 import android.os.Handler;
 import android.view.MotionEvent;
 import android.view.SurfaceHolder;
 import android.view.SurfaceView;
+
+import com.google.firebase.analytics.FirebaseAnalytics;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -206,12 +209,19 @@ public class GameView extends SurfaceView implements SurfaceHolder.Callback  {
 		status = 0;
 		hBlack = 0;
 		mtrx.isShowTiles = false;
+		Bundle b = new Bundle();
+		b.putLong("level", app.level_select);
+		ga.analytics.logEvent(FirebaseAnalytics.Event.LEVEL_START, b);
 	}
-	
+
 	public void win(){
 		ga.admob.bannershow();
 		ga.admob.interstitialshow(ga);
 		status = 1;
+		Bundle b = new Bundle();
+		b.putLong("level", app.level_select);
+		b.putBoolean(FirebaseAnalytics.Param.SUCCESS, true);
+		ga.analytics.logEvent(FirebaseAnalytics.Event.LEVEL_END, b);
 	}
 
 	public void lose(){
@@ -219,6 +229,10 @@ public class GameView extends SurfaceView implements SurfaceHolder.Callback  {
 		ga.admob.interstitialshow(ga);
 		status = -1;
 		mtrx.top_screen.show();
+		Bundle b = new Bundle();
+		b.putLong("level", app.level_select);
+		b.putBoolean(FirebaseAnalytics.Param.SUCCESS, false);
+		ga.analytics.logEvent(FirebaseAnalytics.Event.LEVEL_END, b);
 	}
 
 	public void running(boolean b) {

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "800114797175",
+    "project_id": "matrixo-brother-2264b",
+    "storage_bucket": "matrixo-brother-2264b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:800114797175:android:3d5ace7705b9ee5cedb472",
+        "android_client_info": {
+          "package_name": "ha.gapps.game.badbomb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9q-FgpcMYO8AQNJrIShIM8x2VpIxQz0Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

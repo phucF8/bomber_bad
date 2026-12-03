@@ -11,11 +11,14 @@ import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
 
+import com.google.firebase.analytics.FirebaseAnalytics;
+
 public class GameActivity extends Activity {
 
 	View helperWnd;
 	private GameView gv;
 	public AdmobAds admob;
+	public FirebaseAnalytics analytics;
 
 	@Override
 	public void onCreate(Bundle savedInstanceState) {
@@ -27,6 +30,7 @@ public class GameActivity extends Activity {
 								WindowManager.LayoutParams.FLAG_FULLSCREEN);
 		setContentView(gv = new GameView(this));
 		admob = new AdmobAds(this);
+		analytics = FirebaseAnalytics.getInstance(this);
 	}
 
 	@Override
