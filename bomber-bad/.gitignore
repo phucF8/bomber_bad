@@ -1,0 +1,10 @@
+source/bomberbad_opengl2d/.idea/
+source/bomberbad_opengl2d/local.properties
+source/bomberbad_opengl2d/app/build/
+source/bomberbad_opengl2d/build/
+source/bomberbad_opengl2d/.gradle/
+*.apk
+source/bomberbad_opengl2d_edited/app/build/
+source/bomberbad_opengl2d_edited/build/
+source/bomberbad_opengl2d_edited/.gradle/
+source/bomberbad_opengl2d_edited/.idea/

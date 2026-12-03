@@ -1,0 +1,26 @@
+package sprites;
+
+import ha.gapps.game.badbomb.GameView;
+
+public class Enemy1 extends Enemy {
+
+	public Enemy1(GameView gv) {
+		super(gv);
+		tupdate = 40;
+		bmX = 6;
+	}
+
+	@Override
+	public void update() {
+		if (System.currentTimeMillis() - t>tupdate){
+			if (yframe == 1)
+				gv.mtrx.enemies[id-1] = null;
+			else{
+				thingMove();
+				move();
+			}
+			t = System.currentTimeMillis();
+		}
+	}
+	
+}

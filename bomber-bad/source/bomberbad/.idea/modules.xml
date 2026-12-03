@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/bomberbad.iml" filepath="$PROJECT_DIR$/.idea/modules/bomberbad.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/bomberbad.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/bomberbad.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/bomberbad.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/bomberbad.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/bomberbad.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/bomberbad.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/bomberbad.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/bomberbad.app.unitTest.iml" />
+    </modules>
+  </component>
+</project>

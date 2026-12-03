@@ -1,0 +1,38 @@
+map1	Enemy		
+map2	Enemy,Enemy1							map có thêm stone
+map3	Enemy,Enemy1,Enemy2 (một ít)
+map4	Enemy,Enemy1,Enemy2
+map5	Enemy,Enemy1,Enemy2,Enemy3 (một ít)
+map6	Enemy,Enemy1,Enemy2,Enemy3
+map7	Enemy,Enemy1,Enemy2,Enemy3
+...
+map11	Enemy,Enemy1,Enemy2,Enemy3,Enemy4
+map12	Enemy,Enemy1,Enemy2,Enemy3,Enemy4		map có thêm river
+...
+map15
+
+...
+
+map30	
+
+
+
+ENEMY
+Enemy	thông thường
+Enemy1	fast moving
+Enemy2	strong
+Enemy3	strong+fast
+Enemy4	tìm thấy Player khi trên 1 trục thẳng và không có tường chắn
+Enemy5	từ có tóc thành ko tóc ( ko nhớ rõ )
+Enemy6  ghost, đi xuyên tường thì phải
+Enemy7	đầu có sừng, nhưng ko nhớ rõ là có thể làm gì
+
+
+
+Nhiều điều hạn chế
+Xóa 1 số ảnh thừa, phục vụ moregame
+Button Moving : ko có hiệu ứng khi nhấn, ko rõ moving về hướng nào
+Player animation hơi rối
+Ko biết có nên sửa ko
+
+
