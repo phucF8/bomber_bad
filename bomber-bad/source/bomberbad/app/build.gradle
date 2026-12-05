@@ -1,26 +1,31 @@
 apply plugin: 'com.android.application'
 
 android {
+    namespace 'ha.gapps.game.badbomb'
     compileSdkVersion 34
     buildToolsVersion "34.0.0"
     defaultConfig {
         applicationId "ha.gapps.game.badbomb"
-        minSdkVersion 21
+        minSdkVersion 23
         targetSdkVersion 34
-        versionCode 23
-        versionName "1.0.23"
-        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+        versionCode 27
+        versionName "1.0.27"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
     }
     buildTypes {
         release {
             minifyEnabled false
-            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
 }
 
 dependencies {
-    implementation 'com.google.android.gms:play-services-ads:22.0.0'
+    implementation 'com.google.android.gms:play-services-ads:25.4.0'
     implementation platform('com.google.firebase:firebase-bom:33.5.1')
     implementation 'com.google.firebase:firebase-analytics'
 }
